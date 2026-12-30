@@ -1,5 +1,7 @@
 # Summer 2027 Legal Internships
 
+**[When should a 1L apply for a summer 2027 job?](https://www.bellavego.com/answers/when-do-1ls-apply-for-summer-2027?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.answer)** Now, if you have not applied yet.
+
 Summer 2027 legal internships, clerkships and fellowships still open at legal nonprofits, government offices, courts, companies and law firms. Many are for law students and some take undergraduates; read each posting for who can apply.
 
 **131 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting. Updated December 29, 2026, once a day. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-search).
