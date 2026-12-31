@@ -4,11 +4,9 @@
 
 Summer 2027 legal internships, clerkships and fellowships still open at legal nonprofits, government offices, courts, companies and law firms. Many are for law students and some take undergraduates; read each posting for who can apply.
 
-**130 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-search).
+**130 jobs free to read in full.** Updated December 31, 2026, once a day, from employers' and recruiters' own career sites. Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates)
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-account).
 
 **Closing in the next 7 days (11 jobs)**
 
@@ -27,8 +25,6 @@ Jump to: [More closing dates](#more-closing-dates)
 - [Summer 2027 Criminal Division Legal Intern](https://www.bellavego.com/jobs/san-diego-city-attorney-summer-2027-criminal-division-legal-intern-1c01095?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-free) · San Diego City Attorney · San Diego, CA · posted Dec 26
 - [Summer Legal Internship](https://www.bellavego.com/jobs/federal-defender-program-northern-distri-summer-legal-internship-6685fd6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-free) · Federal Defender Program, Northern District of Illinois · Chicago, IL · posted Dec 26
 
-**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-new). Sign in with Google, no card.
-
 **Closest lists:** [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Public Interest Law Internships, Summer 2027](https://github.com/bellavego/public-interest-law-internships-2027) · [Summer 2027 Legal Internships in Washington, DC](https://github.com/bellavego/summer-2027-legal-internships-dc) · [Summer 2027 Legal Internships in New York City](https://github.com/bellavego/summer-2027-legal-internships-nyc) · [Summer 2027 Legal Internships in California](https://github.com/bellavego/summer-2027-legal-internships-california) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027) · [Entry-Level Legal Jobs](https://github.com/bellavego/entry-level-legal-jobs)
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
@@ -39,7 +35,7 @@ Jump to: [More closing dates](#more-closing-dates)
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -222,4 +218,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-legal-internships/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-legal-internships/issues/new).
