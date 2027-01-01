@@ -2,7 +2,7 @@
 
 Summer 2027 legal internships, clerkships and fellowships still open at legal nonprofits, government offices, courts, companies and law firms.
 
-**130 jobs free to read.** Updated December 31, 2026, once a day from employers' and recruiters' own career sites. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-search).
+**130 jobs free to read.** Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -27,17 +27,11 @@ Summer 2027 legal internships, clerkships and fellowships still open at legal no
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
+
 Many are for law students and some take undergraduates; read each posting for who can apply.
 
 **[When should a 1L apply for a summer 2027 job?](https://www.bellavego.com/answers/when-do-1ls-apply-for-summer-2027?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.answer)** Now, if you have not applied yet.
-
-**134 open postings from 83 employers on our board** (130 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Colorado Legal Services (11), ACLU (9), Public Counsel (7), Brennan Center for Justice (5), US District Court, District of Columbia (5), Robinhood (4). 62 postings state pay and 54 state a closing date.
-
-**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -189,9 +183,17 @@ Dates are the ones employers state in their own postings; most state none. Later
 | [Public Counsel](https://www.bellavego.com/firms/public-counsel/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.firm) | [2027 Summer Intern - Consumer Rights & Economic Justice Project](https://www.bellavego.com/jobs/public-counsel-2027-summer-intern-consumer-rights-economic-justice-project-244e8c6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.role) | Los Angeles, CA |  | Aug 31 | [Apply](https://www.bellavego.com/jobs/public-counsel-2027-summer-intern-consumer-rights-economic-justice-project-244e8c6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.apply) |
 | Community Legal Services | [Summer 2027 Law Student Internship](https://www.bellavego.com/jobs/community-legal-services-summer-2027-law-student-internship-a2a224b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.role) | Philadelphia, PA |  | Aug 20 | [Apply](https://www.bellavego.com/jobs/community-legal-services-summer-2027-law-student-internship-a2a224b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.apply) |
 
+## This list in numbers
+
+**134 open postings from 83 employers on our board** (130 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Colorado Legal Services (11), ACLU (9), Public Counsel (7), Brennan Center for Justice (5), US District Court, District of Columbia (5), Robinhood (4). 62 postings state pay and 54 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+
 ## How to read this list
 
-- Sources: employers' and recruiters' own career sites, read once a day. Closed postings drop off at the next update.
+- Sources: employers' own career sites, plus the job page of the National Association for Public Defense, read once a day. Closed postings drop off at the next update.
 - Class year comes from the posting. "(est.)" means our reader found no years of experience in the posting and we estimated them from the title and duties. Check the posting: some ask for more.
 - Pay is shown only when the posting states it, as a yearly figure (internship pay is converted to a yearly rate).
 
