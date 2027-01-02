@@ -1,8 +1,10 @@
 # Summer 2027 Legal Internships
 
+**As of January 2, 2027, 131 summer 2027 legal internships are open and free to read here, at 87 employers, including Colorado Legal Services (11), ACLU (9), Public Counsel (7), Brennan Center for Justice (5) and US District Court, District of Columbia (5).** The next closing date is January 3, 2027, at ACLU of Pennsylvania; the tables also hold 1 job past its closing date.
+
 Summer 2027 legal internships, clerkships and fellowships still open at legal nonprofits, government offices, courts, companies and law firms.
 
-**132 jobs free to read.** Updated January 2, 2027, once a day. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-search).
+Updated once a day. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.top-account).** Free account with Google, no card. You need it to apply.
 
@@ -212,7 +214,7 @@ Dates are the ones employers state in their own postings; most state none. Later
 - [Recruiting calendar](https://www.bellavego.com/recruiting-calendar?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.calendar) for Google, Apple or Outlook, with the day each employer opened.
 - [Who is hiring in finance and law right now](https://www.bellavego.com/answers?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.answers).
 
-Membership adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.trial). Free with a Google account, no card.
+A free account adds the newest roles, 3 days before they are free here, and up to two emails a day with roles that fit you. [See today's roles](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships&utm_content=summer-2027-legal-internships.trial). Free with a Google account, no card.
 
 ## Related lists
 
